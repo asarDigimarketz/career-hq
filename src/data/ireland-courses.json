@@ -1,0 +1,43 @@
+[
+  {
+    "serialNo": 1,
+    "university": "Trinity College Dublin",
+    "programName": "Master of Science in Computer Science",
+    "campus": "Dublin, Ireland",
+    "country": "Ireland",
+    "studyLevel": "Postgraduate",
+    "duration": "12 Months",
+    "openIntakes": "Sep",
+    "intakeYear": "2025",
+    "entryRequirements": "Bachelor's degree in Computer Science or related field, minimum 2:1 honours, personal statement, references",
+    "ieltsScore": 6.5,
+    "ieltsNoBandLessThan": 6.0,
+    "toeflScore": 88,
+    "pteScore": 63,
+    "pteNoBandLessThan": 59,
+    "gmatScore": null,
+    "workExperience": "Not required",
+    "applicationDeadline": "June 30, 2025",
+    "tuitionFee": "€25,000",
+    "currency": "EUR",
+    "scholarships": [
+      "Trinity College Dublin Postgraduate Scholarship",
+      "Irish Government Scholarship"
+    ],
+    "careerProspects": [
+      "Software Developer",
+      "Data Scientist",
+      "Systems Analyst",
+      "Research Scientist"
+    ],
+    "universityRanking": 101,
+    "programRanking": 75,
+    "accreditation": ["Engineers Ireland", "BCS"],
+    "specializations": [
+      "Artificial Intelligence",
+      "Data Science",
+      "Software Engineering",
+      "Cybersecurity"
+    ]
+  }
+]

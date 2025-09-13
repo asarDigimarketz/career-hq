@@ -1,0 +1,44 @@
+[
+  {
+    "serialNo": 1,
+    "university": "NEOMA Business School",
+    "programName": "Master in Management (Grande École Programme)",
+    "campus": "Reims, France",
+    "country": "France",
+    "studyLevel": "Postgraduate",
+    "duration": "24 Months",
+    "openIntakes": "Sep",
+    "intakeYear": "2025",
+    "entryRequirements": "Bachelor's degree, GMAT/GRE score, essays, interviews, work experience preferred",
+    "ieltsScore": 6.5,
+    "ieltsNoBandLessThan": 6.0,
+    "toeflScore": 85,
+    "pteScore": 62,
+    "pteNoBandLessThan": 58,
+    "gmatScore": 600,
+    "workExperience": "Preferred but not mandatory",
+    "applicationDeadline": "Round 1: Nov, Round 2: Jan, Round 3: Mar",
+    "tuitionFee": "€39,000",
+    "currency": "EUR",
+    "scholarships": [
+      "NEOMA Excellence Scholarship",
+      "French Government Scholarship",
+      "Eiffel Excellence Scholarship"
+    ],
+    "careerProspects": [
+      "Management Consultant",
+      "Investment Banker",
+      "Marketing Manager",
+      "Business Analyst"
+    ],
+    "universityRanking": 150,
+    "programRanking": 85,
+    "accreditation": ["AACSB", "EQUIS", "AMBA"],
+    "specializations": [
+      "International Business",
+      "Finance",
+      "Marketing",
+      "Entrepreneurship"
+    ]
+  }
+]
